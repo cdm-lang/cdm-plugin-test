@@ -1,0 +1,11 @@
+{
+    "name": "test",
+    "version": "1.0.0",
+    "description": "A CDM plugin for test",
+    "schema": "schema.cdm",
+    "wasm": {
+        "file": "target/wasm32-wasip1/release/cdm_plugin_test.wasm",
+        "release_url": "https://github.com/YOUR_ORG/cdm-plugin-test/releases/download/v{version}/plugin.wasm"
+    },
+    "capabilities": ["build", "migrate"]
+}
